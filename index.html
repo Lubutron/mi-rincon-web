@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mi Rincón en la Web - Luis Fernando</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root{
+      --primary-1: #0d6efd;
+      --primary-2: #6610f2;
+      --accent: #20c997;
+    }
+    body {
+      background-color: #f8f9fa;
+      font-family: Inter, Arial, sans-serif;
+      color: #212529;
+      line-height: 1.5;
+    }
+    header.site-hero {
+      background: linear-gradient(135deg, var(--primary-1), var(--primary-2));
+      color: #fff;
+      padding: 64px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .perfile {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border: 6px solid rgba(255,255,255,0.18);
+      box-shadow: 0 8px 24px rgba(11,15,30,0.25);
+    }
+    .decor-circle {
+      position: absolute;
+      right: -120px;
+      top: -80px;
+      width: 360px;
+      height: 360px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 50%;
+      filter: blur(18px);
+      z-index: 1;
+    }
+    .skill-bar {
+      height: 10px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: rgba(0,0,0,0.05);
+    }
+    .skill-fill {
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--primary-1), var(--primary-2));
+    }
+    aside#entregables {
+      background: #fff;
+      border-left: 4px solid var(--accent);
+      padding: 16px;
+      border-radius: 8px;
+    }
+    footer.site-footer{
+      background-color: #212529;
+      color: #fff;
+      padding: 24px 0;
+    }
+    /* Galería */
+    .gallery img{
+      object-fit: cover;
+      height: 200px;
+    }
+    @media (max-width: 767px){
+      .decor-circle { display: none; }
+      .perfile { width: 140px; height: 140px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Mi Rincón</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aventuras">Aventuras</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+          
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="site-hero text-center">
+    <div class="decor-circle"></div>
+    <div class="container hero-inner">
+      <img src="imagenes/Captura de pantalla 2025-09-02 212847.png" alt="Foto de perfil" class="rounded-circle perfile mb-3">
+      <h1 class="display-5 fw-bold">¡Hola! Soy Luis Fernando</h1>
+      <p class="lead mb-4">Este es mi espacio digital: aquí comparto mis pasiones, proyectos y aprendizajes.</p>
+      <a class="btn btn-light btn-lg me-2" href="#proyectos"><i class="bi bi-code-slash"></i> Ver proyectos</a>
+      <a class="btn btn-outline-light btn-lg" href="#contacto"><i class="bi bi-envelope"></i> Contacto</a>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <div class="row g-4">
+      <!-- CONTENIDO -->
+      <div class="col-lg-8">
+
+        <!-- Hobbies -->
+        <section id="hobbies" class="mb-5">
+          <h2 class="h4 mb-3">Mis Hobbies</h2>
+          <div class="row g-3">
+            <article class="col-md-6">
+              <div class="card h-100">
+                <img src="imagenes/Imagen15.jpg" class="card-img-top" alt="Fútbol">
+                <div class="card-body">
+                  <h5 class="card-title">Fútbol</h5>
+                  <p class="card-text">Juego fútbol desde pequeño y me apasiona tanto jugar como analizar partidos.</p>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6">
+              <div class="card h-100">
+                <img src="imagenes/capsule_616x353.jpg" class="card-img-top" alt="Videojuegos">
+                <div class="card-body">
+                  <h5 class="card-title">Videojuegos</h5>
+                  <p class="card-text">Crecí con consolas y hoy me interesa el diseño de niveles y la jugabilidad.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades" class="mb-5">
+          <h2 class="h4 mb-3">Habilidades</h2>
+          <ul class="list-group mb-3">
+            <li class="list-group-item">HTML5 semántico <span class="badge bg-primary">Avanzado</span></li>
+            <li class="list-group-item">CSS / Bootstrap <span class="badge bg-primary">Intermedio</span></li>
+            <li class="list-group-item">JavaScript <span class="badge bg-secondary">Intermedio</span></li>
+            <li class="list-group-item">Trabajo en equipo <span class="badge bg-success">Fuerte</span></li>
+          </ul>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos" class="mb-5">
+          <h2 class="h4 mb-3">Proyectos</h2>
+          <div class="row g-3">
+            <article class="col-md-6">
+              <div class="card h-100">
+                <div class="card-body">
+                  <img src="imagenes/fro.png" class="card-img-top" alt="Base de datos">
+                  <h5 class="card-title">Proyecto l</h5>
+                  <p class="card-text">Frontend.</p>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6">
+              <div class="card h-100">
+                <img src="imagenes/bac.png" class="card-img-top" alt="Base de datos">
+                <div class="card-body">
+                  <h5 class="card-title">Modelo de Base de Datos</h5>
+                  <p class="card-text">Diseño de una base de datos relacional enfocada en escalabilidad.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Aventuras -->
+        <section id="aventuras" class="mb-5">
+          <h2 class="h4 mb-3">Mis Aventuras</h2>
+          <p>La aventura más memorable fue un viaje con amigos a la playa el 18 de julio. Una experiencia de convivencia y aprendizaje.</p>
+        </section>
+
+        <!-- Galería -->
+        <section id="galeria" class="mb-5">
+          <h2 class="h4 mb-3">Galería</h2>
+          <div class="row g-2 gallery">
+            <div class="col-6 col-md-4"><img src="imagenes/Imagen1.jpg" class="w-100 rounded"></div>
+            <div class="col-6 col-md-4"><img src="imagenes/Imagen2.jpg" class="w-100 rounded"></div>
+            <div class="col-6 col-md-4"><img src="imagenes/Imagen14.jpg" class="w-100 rounded"></div>
+          </div>
+        </section>
+
+  
+
+        <!-- Contacto -->
+        <section id="contacto" class="mb-5">
+          <h2 class="h4 mb-3">Contacto</h2>
+          <p><i class="bi bi-envelope"></i> Correo: <strong>ltrejozaragoza@gmail.com</strong></p>
+          <p><i class="bi bi-linkedin"></i> Instagram: <a href="https://www.instagram.com/lubu_m13?igsh=Znp3dmY4OWlzcGdl&utm_source=qr" target="_blank">Instagram</a></p>
+          <p><i class="bi bi-github"></i> GitHub: <a href="#" target="_blank">github.com/tu-usuario</a></p>
+        </section>
+      
+
+  
+  </main>
+
+  <footer class="site-footer text-center">
+    <p>© 2025 Mi Rincón en la Web | Hecho con Bootstrap</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
